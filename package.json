@@ -1,0 +1,15 @@
+{
+  "name": "estruturas-repeticao07-01-2026",
+  "version": "1.0.0",
+  "main": "01_lista_compras.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
